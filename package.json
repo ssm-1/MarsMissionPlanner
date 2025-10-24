@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s063gt155s",
+  "description": "https://scrimba.com/learn-python-c03/~06wz/s06c6fn6jm/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
