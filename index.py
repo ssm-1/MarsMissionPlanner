@@ -33,7 +33,7 @@ fuel_price = 1.8             # dollars per liter
 
 print("===== Mars Mission Planner =====\n")
 
-def speed_to_reach(speed, mars_distance): 
+def speed_to_reach(speed, distance=mars_distance): 
     time = mars_distance / speed 
     return time
 
@@ -42,10 +42,10 @@ def total_fuel_cost(mars_distance, fuel_rate, fuel_price):
     total_cost = mars_distance * fuel_rate * fuel_price
     return total_cost
 
-print(str(speed_to_reach(speed=40000, mars_distance)) + str(total_fuel_cost(mars_distance, fuel_rate, fuel_price))
-+ "Pathfinder")
-print(str(speed_to_reach(speed=mission_2_speed, mars_distance)) + str(total_fuel_cost(mars_distance, fuel_rate, fuel_price)) + "Perseverance")
-print(str(speed_to_reach(speed=mission_3_speed, mars_distance)) + str(total_fuel_cost(mars_distance, fuel_rate, fuel_price)) + "Starship")
+print(str(speed_to_reach(speed=40000, distance=mars_distance)) + " "  + str(total_fuel_cost(mars_distance, fuel_rate, fuel_price))
++ " Pathfinder")
+print(str(speed_to_reach(speed=mission_2_speed, distance=mars_distance)) + " "  + str(total_fuel_cost(mars_distance, fuel_rate, fuel_price)) + " Perseverance")
+print(str(speed_to_reach(speed=mission_3_speed, distance=mars_distance)) + " "  + str(total_fuel_cost(mars_distance, fuel_rate, fuel_price)) + " Starship")
 
 total_fuel_cost(mars_distance, fuel_rate, fuel_price)
 
